@@ -1,6 +1,207 @@
 {
  "entries": [
   {
+   "date": "2026-12-27",
+   "at": "2026-12-27T06:52+08:00",
+   "tag": "backup-2026-12-27",
+   "total_bytes": 22517641,
+   "all_url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-12-27/all.zip",
+   "apps": {
+    "ai-pulse": {
+     "sha": "ba3393b",
+     "files": 31,
+     "skipped": 0,
+     "skipped_bytes": 0,
+     "bytes": 63694,
+     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-12-27/ai-pulse.zip"
+    },
+    "christmas-photo-tree": {
+     "sha": "97c3f28",
+     "files": 9,
+     "skipped": 0,
+     "skipped_bytes": 0,
+     "bytes": 375018,
+     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-12-27/christmas-photo-tree.zip"
+    },
+    "crosscheck": {
+     "sha": "225e6d5",
+     "files": 116,
+     "skipped": 0,
+     "skipped_bytes": 0,
+     "bytes": 1498400,
+     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-12-27/crosscheck.zip"
+    },
+    "ease": {
+     "sha": "f0668b6",
+     "files": 22,
+     "skipped": 0,
+     "skipped_bytes": 0,
+     "bytes": 123663,
+     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-12-27/ease.zip"
+    },
+    "Forge": {
+     "sha": "99f7b9e",
+     "files": 68,
+     "skipped": 54,
+     "skipped_bytes": 340195812,
+     "bytes": 3442176,
+     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-12-27/Forge.zip"
+    },
+    "Fund-diary": {
+     "sha": "7dc5453",
+     "files": 985,
+     "skipped": 1,
+     "skipped_bytes": 78415414,
+     "bytes": 3293664,
+     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-12-27/Fund-diary.zip"
+    },
+    "Game-On": {
+     "sha": "f6f76a0",
+     "files": 17,
+     "skipped": 0,
+     "skipped_bytes": 0,
+     "bytes": 126089,
+     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-12-27/Game-On.zip"
+    },
+    "game-on-rebuild": {
+     "sha": "db17670",
+     "files": 30,
+     "skipped": 0,
+     "skipped_bytes": 0,
+     "bytes": 201741,
+     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-12-27/game-on-rebuild.zip"
+    },
+    "gewu": {
+     "sha": "49f9a47",
+     "files": 12,
+     "skipped": 0,
+     "skipped_bytes": 0,
+     "bytes": 198095,
+     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-12-27/gewu.zip"
+    },
+    "gomoku": {
+     "sha": "731cf2c",
+     "files": 23,
+     "skipped": 0,
+     "skipped_bytes": 0,
+     "bytes": 297497,
+     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-12-27/gomoku.zip"
+    },
+    "hub": {
+     "sha": "a094016",
+     "files": 15,
+     "skipped": 0,
+     "skipped_bytes": 0,
+     "bytes": 53761,
+     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-12-27/hub.zip"
+    },
+    "huiyin": {
+     "sha": "9f42673",
+     "files": 4,
+     "skipped": 0,
+     "skipped_bytes": 0,
+     "bytes": 34646,
+     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-12-27/huiyin.zip"
+    },
+    "leader-party-newchina": {
+     "sha": "e38d70e",
+     "files": 53,
+     "skipped": 0,
+     "skipped_bytes": 0,
+     "bytes": 1016844,
+     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-12-27/leader-party-newchina.zip"
+    },
+    "life-album": {
+     "sha": "9acf633",
+     "files": 5,
+     "skipped": 0,
+     "skipped_bytes": 0,
+     "bytes": 87215,
+     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-12-27/life-album.zip"
+    },
+    "life-radar": {
+     "sha": "558b786",
+     "files": 22,
+     "skipped": 0,
+     "skipped_bytes": 0,
+     "bytes": 368808,
+     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-12-27/life-radar.zip"
+    },
+    "meal-compass": {
+     "sha": "a2a3ef4",
+     "files": 30,
+     "skipped": 0,
+     "skipped_bytes": 0,
+     "bytes": 66448,
+     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-12-27/meal-compass.zip"
+    },
+    "methodology": {
+     "sha": "dc87d03",
+     "files": 70,
+     "skipped": 0,
+     "skipped_bytes": 0,
+     "bytes": 273669,
+     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-12-27/methodology.zip"
+    },
+    "methodology-public": {
+     "sha": "6e8e9eb",
+     "files": 18,
+     "skipped": 0,
+     "skipped_bytes": 0,
+     "bytes": 38941,
+     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-12-27/methodology-public.zip"
+    },
+    "methodology-pwa": {
+     "sha": "3dc64b9",
+     "files": 75,
+     "skipped": 0,
+     "skipped_bytes": 0,
+     "bytes": 280895,
+     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-12-27/methodology-pwa.zip"
+    },
+    "spencer-daily-pwa": {
+     "sha": "2a28068",
+     "files": 11,
+     "skipped": 0,
+     "skipped_bytes": 0,
+     "bytes": 60991,
+     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-12-27/spencer-daily-pwa.zip"
+    },
+    "xmas-card": {
+     "sha": "cf8c27b",
+     "files": 27,
+     "skipped": 4,
+     "skipped_bytes": 18341607,
+     "bytes": 776674,
+     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-12-27/xmas-card.zip"
+    },
+    "Yaya": {
+     "sha": "ea4269e",
+     "files": 10,
+     "skipped": 0,
+     "skipped_bytes": 0,
+     "bytes": 44086,
+     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-12-27/Yaya.zip"
+    },
+    "yiwei": {
+     "sha": "e5e9a74",
+     "files": 65,
+     "skipped": 0,
+     "skipped_bytes": 0,
+     "bytes": 1774335,
+     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-12-27/yiwei.zip"
+    },
+    "zuoyou": {
+     "sha": "77b1fda",
+     "files": 160,
+     "skipped": 0,
+     "skipped_bytes": 0,
+     "bytes": 8017781,
+     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-12-27/zuoyou.zip"
+    }
+   }
+  },
+  {
    "date": "2026-12-26",
    "at": "2026-12-26T07:28+08:00",
    "tag": "backup-2026-12-26",
@@ -5122,159 +5323,6 @@
      "skipped_bytes": 0,
      "bytes": 8017781,
      "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-11-27/zuoyou.zip"
-    }
-   }
-  },
-  {
-   "date": "2026-11-26",
-   "at": "2026-11-26T10:18+08:00",
-   "tag": "backup-2026-11-26",
-   "total_bytes": 20065378,
-   "all_url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-11-26/all.zip",
-   "apps": {
-    "crosscheck": {
-     "sha": "410f8c6",
-     "files": 107,
-     "skipped": 0,
-     "skipped_bytes": 0,
-     "bytes": 1448804,
-     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-11-26/crosscheck.zip"
-    },
-    "ease": {
-     "sha": "f0668b6",
-     "files": 22,
-     "skipped": 0,
-     "skipped_bytes": 0,
-     "bytes": 123663,
-     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-11-26/ease.zip"
-    },
-    "Forge": {
-     "sha": "99f7b9e",
-     "files": 68,
-     "skipped": 54,
-     "skipped_bytes": 340195812,
-     "bytes": 3442176,
-     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-11-26/Forge.zip"
-    },
-    "Fund-diary": {
-     "sha": "2a3fc66",
-     "files": 695,
-     "skipped": 1,
-     "skipped_bytes": 45310162,
-     "bytes": 2282509,
-     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-11-26/Fund-diary.zip"
-    },
-    "Game-On": {
-     "sha": "3861a45",
-     "files": 17,
-     "skipped": 0,
-     "skipped_bytes": 0,
-     "bytes": 129175,
-     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-11-26/Game-On.zip"
-    },
-    "game-on-rebuild": {
-     "sha": "7c6f80e",
-     "files": 30,
-     "skipped": 0,
-     "skipped_bytes": 0,
-     "bytes": 233610,
-     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-11-26/game-on-rebuild.zip"
-    },
-    "gewu": {
-     "sha": "49f9a47",
-     "files": 12,
-     "skipped": 0,
-     "skipped_bytes": 0,
-     "bytes": 198095,
-     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-11-26/gewu.zip"
-    },
-    "gomoku": {
-     "sha": "731cf2c",
-     "files": 23,
-     "skipped": 0,
-     "skipped_bytes": 0,
-     "bytes": 297497,
-     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-11-26/gomoku.zip"
-    },
-    "hub": {
-     "sha": "d0ae66a",
-     "files": 15,
-     "skipped": 0,
-     "skipped_bytes": 0,
-     "bytes": 52564,
-     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-11-26/hub.zip"
-    },
-    "leader-party-newchina": {
-     "sha": "e38d70e",
-     "files": 53,
-     "skipped": 0,
-     "skipped_bytes": 0,
-     "bytes": 1016844,
-     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-11-26/leader-party-newchina.zip"
-    },
-    "life-radar": {
-     "sha": "b236043",
-     "files": 22,
-     "skipped": 0,
-     "skipped_bytes": 0,
-     "bytes": 342420,
-     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-11-26/life-radar.zip"
-    },
-    "meal-compass": {
-     "sha": "a2a3ef4",
-     "files": 30,
-     "skipped": 0,
-     "skipped_bytes": 0,
-     "bytes": 66448,
-     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-11-26/meal-compass.zip"
-    },
-    "methodology": {
-     "sha": "dc87d03",
-     "files": 70,
-     "skipped": 0,
-     "skipped_bytes": 0,
-     "bytes": 273669,
-     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-11-26/methodology.zip"
-    },
-    "methodology-public": {
-     "sha": "6e8e9eb",
-     "files": 18,
-     "skipped": 0,
-     "skipped_bytes": 0,
-     "bytes": 38941,
-     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-11-26/methodology-public.zip"
-    },
-    "methodology-pwa": {
-     "sha": "3dc64b9",
-     "files": 75,
-     "skipped": 0,
-     "skipped_bytes": 0,
-     "bytes": 280895,
-     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-11-26/methodology-pwa.zip"
-    },
-    "Yaya": {
-     "sha": "ea4269e",
-     "files": 10,
-     "skipped": 0,
-     "skipped_bytes": 0,
-     "bytes": 44086,
-     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-11-26/Yaya.zip"
-    },
-    "yiwei": {
-     "sha": "e5e9a74",
-     "files": 65,
-     "skipped": 0,
-     "skipped_bytes": 0,
-     "bytes": 1774335,
-     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-11-26/yiwei.zip"
-    },
-    "zuoyou": {
-     "sha": "77b1fda",
-     "files": 160,
-     "skipped": 0,
-     "skipped_bytes": 0,
-     "bytes": 8017781,
-     "url": "https://github.com/zxy8125ss/hub/releases/download/backup-2026-11-26/zuoyou.zip"
     }
    }
   }
